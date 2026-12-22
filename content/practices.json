@@ -579,7 +579,7 @@
           "_comment": "The case study calls it \"the system\" throughout and never named it, so the page asserted shipped work while withholding the only thing that lets a reader verify it. Structured rather than inlined because renderProof escapes every string it is given — an <a> written into the prose would render as visible tag text.",
           "before": "The system described here is",
           "name": "VTRAFFIC",
-          "url": "https://vtraffic.nexus",
+          "url": "https://www.vtraffic.nexus",
           "after": ", and it is live. Every claim on this page can be checked against it."
         },
         "context": [

@@ -14,7 +14,7 @@ stale on contact.
 | repo | serves | notes |
 |---|---|---|
 | `timmzero/vestibular` | vestibular.nexus | consulting site, two practices |
-| `timmzero/VTRAFFIC` | vtraffic.nexus | product marketing site |
+| `timmzero/VTRAFFIC` | www.vtraffic.nexus | product marketing site |
 | `timmzero/Vestibular-Traffic-Management` | tm.vestibular.nexus | the VTM platform — **different discipline, uses D-numbers** |
 
 **Neither marketing site uses D-numbers.** Do not allocate one, and do not
